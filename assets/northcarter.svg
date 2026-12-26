@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img">
+  <title>NORTHCARTER — CODE. ART. INTELLIGENCE.</title>
+  <rect width="1200" height="450" fill="#090909"/>
+  <g fill="none" stroke="#eee" stroke-width="2">
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(660 148) rotate(0.00) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(672 148) rotate(2.65) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(684 148) rotate(5.29) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(696 148) rotate(7.94) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(708 148) rotate(10.59) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(720 148) rotate(13.24) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(732 148) rotate(15.88) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(744 148) rotate(18.53) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(756 148) rotate(21.18) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(768 148) rotate(23.82) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(780 148) rotate(26.47) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(792 148) rotate(29.12) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(804 148) rotate(31.76) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(816 148) rotate(34.41) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(828 148) rotate(37.06) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(840 148) rotate(39.71) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(852 148) rotate(42.35) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(864 148) rotate(45.00) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(876 148) rotate(47.65) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(888 148) rotate(50.29) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(900 148) rotate(52.94) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(912 148) rotate(55.59) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(924 148) rotate(58.24) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(936 148) rotate(60.88) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(948 148) rotate(63.53) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(960 148) rotate(66.18) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(972 148) rotate(68.82) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(984 148) rotate(71.47) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(996 148) rotate(74.12) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1008 148) rotate(76.76) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1020 148) rotate(79.41) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1032 148) rotate(82.06) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1044 148) rotate(84.71) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1056 148) rotate(87.35) scale(.97)"/>
+    <rect x="-105" y="-105" width="210" height="210" transform="translate(1068 148) rotate(90.00) scale(.97)"/>
+  </g>
+  <g font-family="Helvetica,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-3" fill="#fafafa">
+    <text x="40" y="90">CODE.</text>
+    <text x="40" y="149">ART.</text>
+    <text x="40" y="208">INTELLIGENCE.</text>
+  </g>
+  <path stroke="#999" stroke-width="2" d="M44 252H486M44 242V262M486 242V262"/>
+  <g transform="translate(56 306) scale(1.11 1.14)" stroke="#fafafa" stroke-width="19" stroke-linecap="square" stroke-linejoin="bevel" fill="none">
+    <path transform="translate(0 0)" d="M0 90V0H3L59 90H62V0"/>
+    <path transform="translate(95 0)" d="M31 0Q0 0 0 32V58Q0 90 31 90T62 58V32Q62 0 31 0Z"/>
+    <path transform="translate(190 0)" d="M0 90V0H35Q61 0 61 23T35 46H0M32 46L63 90"/>
+    <path transform="translate(278 0)" d="M-2 0H64M31 0V90"/>
+    <path transform="translate(366 0)" d="M0 0V90M62 0V90M0 44H62"/>
+    <path transform="translate(461 0)" d="M62 26Q59 0 31 0Q0 0 0 32V58Q0 90 31 90Q59 90 62 64"/>
+    <path transform="translate(556 0)" d="M-3 90L26 0H36L65 90M8 62H54"/>
+    <path transform="translate(650 0)" d="M0 90V0H35Q61 0 61 23T35 46H0M32 46L63 90"/>
+    <path transform="translate(738 0)" d="M-2 0H64M31 0V90"/>
+    <path transform="translate(826 0)" d="M59 0H0V90H59M0 44H51"/>
+    <path transform="translate(916 0)" d="M0 90V0H35Q61 0 61 23T35 46H0M32 46L63 90"/>
+  </g>
+</svg>
