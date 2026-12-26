@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>ANTIBODY — paired receptors</title>
+  <rect width="128" height="128" fill="#ebebeb"/>
+  <path fill="none" stroke="#090909" stroke-width="13" d="M16 24L52 60V109M112 24L76 60V109M36 14L64 42L92 14"/>
+  <path fill="#090909" d="M16 58L34 76V94L16 76ZM112 58L94 76V94L112 76Z"/>
+</svg>
