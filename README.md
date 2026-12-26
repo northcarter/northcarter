@@ -1,7 +1,6 @@
-![NORTHCARTER — CODE. ART. INTELLIGENCE.](assets/northcarter.svg)
+![086](assets/086.gif)
 
-**Independent Developer & Artist**  
-Building systems that make intelligent systems better.
+**Independent Developer & Artist**
 
 ---
 
